@@ -44,10 +44,10 @@ The objective of this project was to architect a single physical network infrast
 6. **Test NAT:** Open a Management PC and ping `8.8.8.8`. Run `show ip nat translations` on the Core Router to see the active PAT translation.
 
 ## 👥 Team Members - Group 5
-* **[Name 1]** - [NIM]
-* **[Name 2]** - [NIM]
-* **[Name 3]** - [NIM]
-* **[Name 4]** - [NIM]
-* **[Name 5]** - [NIM]
+* **[Bandar Qaid Ahmed Abdulrab]** - [244110601013]
+* **[Fauzan Burhan Panuntun]** - [244110601021]
+* **[Setia Sirajan Munawar]** - [244110601047]
+* **[Sinta Nuria]** - [244110601048]
+* **[Tri Isnani Setyaningsih]** - [244110601050]
 
 *Academic Year 2025/2026 - Computer Networks Practicum*
