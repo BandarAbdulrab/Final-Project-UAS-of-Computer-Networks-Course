@@ -10,7 +10,7 @@ This repository contains the design, configuration, and documentation for an ent
 
 The objective of this project was to architect a single physical network infrastructure capable of securely serving six distinct operational groups (Front Office, Management, Finance, Server Farm, Staff Wi-Fi, and Guest Wi-Fi) while ensuring strict logical isolation and internet connectivity.
 
-### 🎥 **[Watch the Full Video Demonstration Here](INSERT_YOUR_YOUTUBE_LINK_HERE)**
+### 🎥 **[Watch the Full Video Demonstration Here](https://youtu.be/DgtrtNIOFgQ)**
 
 ## 🛠️ Technologies & Protocols Implemented
 * **VLAN Segmentation:** 6 isolated Layer 2 broadcast domains (/24 subnets).
